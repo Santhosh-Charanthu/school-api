@@ -1,0 +1,88 @@
+{
+	"info": {
+		"_postman_id": "e4e50892-3ae1-4348-ad7e-acf7e96ea274",
+		"name": "School Management API",
+		"description": "APIs to manage schools: Add a new school and list schools sorted by proximity.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47493765"
+	},
+	"item": [
+		{
+			"name": "Add School",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Delhi Public School\",\r\n  \"address\": \"RK Puram, New Delhi, India\",\r\n  \"latitude\": 28.5672,\r\n  \"longitude\": 77.2100\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://school-api-7f2d.onrender.com/addSchool",
+					"protocol": "https",
+					"host": [
+						"school-api-7f2d",
+						"onrender",
+						"com"
+					],
+					"path": [
+						"addSchool"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "List Schools",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://school-api-7f2d.onrender.com/listSchools?lat=28.6139&lng=77.2090",
+					"protocol": "https",
+					"host": [
+						"school-api-7f2d",
+						"onrender",
+						"com"
+					],
+					"path": [
+						"listSchools"
+					],
+					"query": [
+						{
+							"key": "lat",
+							"value": "28.6139"
+						},
+						{
+							"key": "lng",
+							"value": "77.2090"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
